@@ -8,5 +8,5 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	for shotBody in get_colliding_bodies():
 		queue_free()
-		if (shotBody.has_method("die")):
-			shotBody.die()
+		if (shotBody.has_method("shot")):
+			shotBody.shot()

@@ -5,6 +5,8 @@
 [ext_resource type="Script" uid="uid://dnus5r3jwlmjy" path="res://scenes/area_2d.gd" id="3_sugp2"]
 [ext_resource type="Script" uid="uid://dp2s860osbos3" path="res://scenes/label.gd" id="4_jyhfs"]
 [ext_resource type="Script" uid="uid://u3jnqhp1vk2m" path="res://scenes/game_won_label.gd" id="5_tbgi4"]
+[ext_resource type="Script" uid="uid://cl8ds6mr16lff" path="res://scenes/obstacle.gd" id="6_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://c6bm88shaywkw" path="res://icon.svg" id="7_tipki"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_xu7wj"]
 normal = Vector2(1, 0)
@@ -19,6 +21,9 @@ normal = Vector2(0, 1)
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_tbgi4"]
 normal = Vector2(1, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xu7wj"]
+size = Vector2(126.99999, 127.999985)
 
 [node name="Game" type="Node2D" unique_id=227766720]
 process_mode = 3
@@ -55,8 +60,14 @@ script = ExtResource("3_sugp2")
 position = Vector2(-41, 709)
 shape = SubResource("WorldBoundaryShape2D_sugp2")
 
-[node name="RespawnTimer" type="Timer" parent="." unique_id=478360249]
+[node name="PlayerRespawnTimer" type="Timer" parent="." unique_id=478360249]
+process_mode = 1
 one_shot = true
+
+[node name="HELLicopterSpawnTimer" type="Timer" parent="." unique_id=1482645620]
+process_mode = 1
+wait_time = 26.700000000000003
+autostart = true
 
 [node name="Label" type="Label" parent="." unique_id=79086232]
 offset_left = 5.0
@@ -83,11 +94,54 @@ script = ExtResource("3_sugp2")
 position = Vector2(-153, 2)
 shape = SubResource("WorldBoundaryShape2D_tbgi4")
 
+[node name="ObstacleGroup" type="Node2D" parent="." unique_id=294678839]
+position = Vector2(198.00003, 460.09088)
+
+[node name="Obstacle" type="StaticBody2D" parent="ObstacleGroup" unique_id=448411712]
+position = Vector2(45.99997, 3.9091187)
+collision_mask = 3
+script = ExtResource("6_o6xl0")
+
+[node name="Sprite2D" type="Sprite2D" parent="ObstacleGroup/Obstacle" unique_id=307986630]
+position = Vector2(-2.0000305, -4.0908813)
+texture = ExtResource("7_tipki")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ObstacleGroup/Obstacle" unique_id=658758185]
+position = Vector2(-2.5000305, -5.0908813)
+shape = SubResource("RectangleShape2D_xu7wj")
+
+[node name="Obstacle2" type="StaticBody2D" parent="ObstacleGroup" unique_id=1204144088]
+position = Vector2(305.99997, 1.9091187)
+collision_mask = 3
+script = ExtResource("6_o6xl0")
+
+[node name="Sprite2D" type="Sprite2D" parent="ObstacleGroup/Obstacle2" unique_id=874505254]
+position = Vector2(-2.0000305, -4.0908813)
+texture = ExtResource("7_tipki")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ObstacleGroup/Obstacle2" unique_id=1806639496]
+position = Vector2(-2.5000305, -5.0908813)
+shape = SubResource("RectangleShape2D_xu7wj")
+
+[node name="Obstacle3" type="StaticBody2D" parent="ObstacleGroup" unique_id=30967243]
+position = Vector2(583, 0.90911865)
+collision_mask = 3
+script = ExtResource("6_o6xl0")
+
+[node name="Sprite2D" type="Sprite2D" parent="ObstacleGroup/Obstacle3" unique_id=1196532599]
+position = Vector2(-2.0000305, -4.0908813)
+texture = ExtResource("7_tipki")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ObstacleGroup/Obstacle3" unique_id=32118241]
+position = Vector2(-2.5000305, -5.0908813)
+shape = SubResource("RectangleShape2D_xu7wj")
+
 [connection signal="game_won" from="." to="GameWonLabel" method="_on_game_game_won"]
 [connection signal="score_changed" from="." to="Label" method="_on_game_score_changed"]
 [connection signal="state_changed" from="." to="Earthlings" method="_on_game_state_changed"]
 [connection signal="state_changed" from="." to="GameWonLabel" method="_on_game_state_changed"]
 [connection signal="body_entered" from="CeilingDespawnArea" to="CeilingDespawnArea" method="_on_body_entered"]
 [connection signal="body_entered" from="FloorDespawnArea" to="FloorDespawnArea" method="_on_body_entered"]
-[connection signal="timeout" from="RespawnTimer" to="." method="_on_respawn_timer_timeout"]
+[connection signal="timeout" from="PlayerRespawnTimer" to="." method="_on_respawn_timer_timeout"]
+[connection signal="timeout" from="HELLicopterSpawnTimer" to="." method="_on_hel_licopter_respawn_timer_timeout"]
 [connection signal="body_entered" from="LeftDespawnArea" to="LeftDespawnArea" method="_on_body_entered"]

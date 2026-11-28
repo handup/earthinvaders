@@ -13,6 +13,7 @@ height = 18
 size = Vector2(18, 59)
 
 [node name="Player" type="CharacterBody2D" unique_id=99828147]
+process_mode = 1
 disable_mode = 1
 collision_layer = 2
 script = ExtResource("1_8afob")

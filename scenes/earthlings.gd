@@ -21,7 +21,7 @@ func shootIfPlayerClose():
 	if !player: return
 	for earthling_group in get_children():
 		for earthling in earthling_group.get_children():
-			if canShoot() and (abs(player.position.x - earthling.position.x) < 200):
+			if canShoot() and (abs(player.position.x - earthling.global_position.x) < 200):
 				earthling.shoot()
 
 
@@ -36,5 +36,3 @@ func _on_movement_timeout():
 	else:
 		position.x += direction
 	movementCounter += 1
-	print(position)
-	print("timeout")

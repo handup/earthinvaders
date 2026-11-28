@@ -16,7 +16,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-func die():
+func shot():
 	game._on_enemy_death(100)
 	queue_free()
 

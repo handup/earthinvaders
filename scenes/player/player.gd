@@ -25,9 +25,10 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	
-func die():
-	death.emit()
-	queue_free()
+func shot():
+	pass
+	#death.emit()
+	#queue_free()
 
 func shoot():
 	if spawnedRocket: 
@@ -37,5 +38,5 @@ func shoot():
 	rocketNode.top_level = true
 	rocketNode.position = position
 	rocketNode.position.y -= 20
-	rocketNode.linear_velocity.y = -500
+	rocketNode.linear_velocity.y = -1500
 	add_child(rocketNode)
