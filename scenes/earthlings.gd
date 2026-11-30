@@ -18,16 +18,10 @@ func _process(delta: float) -> void:
 			pass
 		
 func shootIfPlayerClose():
-	if !player: return
-	for earthling_group in get_children():
-		for earthling in earthling_group.get_children():
-			if canShoot() and (abs(player.position.x - earthling.global_position.x) < 200):
-				earthling.shoot()
-
-
-func canShoot():
-	return (randi() % 20 == 2) and get_tree().get_nodes_in_group("enemy_rocket").size() < 3
-	
+	if !player or get_tree().get_nodes_in_group("enemy_rocket").size() > 3: return
+	for earthling_column in get_children():
+		if earthling_column.has_method("decide_shoot"):
+			earthling_column.decide_shoot(player.position)
 
 func _on_movement_timeout():
 	if movementCounter % 10 == 0:

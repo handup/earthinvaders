@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://by5fuoynjvdyx" path="res://scenes/earthling_4.tscn" id="1_e037t"]
 [ext_resource type="Script" uid="uid://b75lp2x1fqybm" path="res://scenes/earthlings.gd" id="1_g8pf7"]
 [ext_resource type="PackedScene" uid="uid://cw3ccjna5alap" path="res://scenes/earthling_1.tscn" id="2_01ocv"]
+[ext_resource type="Script" uid="uid://cs8l66317ited" path="res://scenes/earth_column.gd" id="2_urn64"]
 [ext_resource type="PackedScene" uid="uid://dpudno7ry7cak" path="res://scenes/earthling_3.tscn" id="3_8dgls"]
 
 [node name="Earthlings" type="Node2D" unique_id=1859950478]
@@ -12,6 +13,7 @@ script = ExtResource("1_g8pf7")
 autostart = true
 
 [node name="EarthColumn" type="Node2D" parent="." unique_id=1857602965]
+script = ExtResource("2_urn64")
 
 [node name="Brick6" parent="EarthColumn" unique_id=1667136553 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
@@ -33,6 +35,7 @@ position = Vector2(50, 132)
 
 [node name="EarthColumn2" type="Node2D" parent="." unique_id=253490798]
 position = Vector2(120, 0)
+script = ExtResource("2_urn64")
 
 [node name="Brick6" parent="EarthColumn2" unique_id=75532010 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
@@ -54,6 +57,7 @@ position = Vector2(50, 132)
 
 [node name="EarthColumn3" type="Node2D" parent="." unique_id=1067842380]
 position = Vector2(240, 0)
+script = ExtResource("2_urn64")
 
 [node name="Brick6" parent="EarthColumn3" unique_id=1569750938 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
@@ -75,6 +79,7 @@ position = Vector2(50, 132)
 
 [node name="EarthColumn4" type="Node2D" parent="." unique_id=80209400]
 position = Vector2(360, 0)
+script = ExtResource("2_urn64")
 
 [node name="Brick6" parent="EarthColumn4" unique_id=506279158 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
@@ -96,6 +101,7 @@ position = Vector2(50, 132)
 
 [node name="EarthColumn5" type="Node2D" parent="." unique_id=1465210983]
 position = Vector2(480, 0)
+script = ExtResource("2_urn64")
 
 [node name="Brick6" parent="EarthColumn5" unique_id=807244192 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
@@ -117,6 +123,7 @@ position = Vector2(50, 132)
 
 [node name="EarthColumn6" type="Node2D" parent="." unique_id=811762382]
 position = Vector2(600, 0)
+script = ExtResource("2_urn64")
 
 [node name="Brick6" parent="EarthColumn6" unique_id=961825298 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
@@ -138,6 +145,7 @@ position = Vector2(50, 132)
 
 [node name="EarthColumn7" type="Node2D" parent="." unique_id=1245677641]
 position = Vector2(720, 0)
+script = ExtResource("2_urn64")
 
 [node name="Brick6" parent="EarthColumn7" unique_id=1400178799 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
@@ -159,6 +167,7 @@ position = Vector2(50, 132)
 
 [node name="EarthColumn8" type="Node2D" parent="." unique_id=2031122017]
 position = Vector2(840, 0)
+script = ExtResource("2_urn64")
 
 [node name="Brick6" parent="EarthColumn8" unique_id=98307231 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)

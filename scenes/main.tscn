@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://u3jnqhp1vk2m" path="res://scenes/game_won_label.gd" id="5_tbgi4"]
 [ext_resource type="Script" uid="uid://cl8ds6mr16lff" path="res://scenes/obstacle.gd" id="6_o6xl0"]
 [ext_resource type="Texture2D" uid="uid://c6bm88shaywkw" path="res://icon.svg" id="7_tipki"]
+[ext_resource type="AudioStream" uid="uid://c878xvi73yh7y" path="res://ASSets/earthinvaders.mp3" id="8_tipki"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_xu7wj"]
 normal = Vector2(1, 0)
@@ -135,6 +136,10 @@ texture = ExtResource("7_tipki")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ObstacleGroup/Obstacle3" unique_id=32118241]
 position = Vector2(-2.5000305, -5.0908813)
 shape = SubResource("RectangleShape2D_xu7wj")
+
+[node name="BackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=1382573641]
+stream = ExtResource("8_tipki")
+autoplay = true
 
 [connection signal="game_won" from="." to="GameWonLabel" method="_on_game_game_won"]
 [connection signal="score_changed" from="." to="Label" method="_on_game_score_changed"]
