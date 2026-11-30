@@ -20,7 +20,7 @@ func shot():
 	game._on_enemy_death(100)
 	queue_free()
 
-func shoot():
+func shoot(speed: float):
 	if spawnedRocket: 
 		return
 	var rocketNode: RigidBody2D = rocket.instantiate()
@@ -29,6 +29,6 @@ func shoot():
 	# TODO: maybe look into it at some point MAYBE
 	rocketNode.position = global_position
 	rocketNode.position.y += 20
-	rocketNode.linear_velocity.y = 500
+	rocketNode.linear_velocity.y = 500 + speed * 10
 	add_child(rocketNode)
 	return spawnedRocket

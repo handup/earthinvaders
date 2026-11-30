@@ -55,9 +55,9 @@ func win_game() -> void:
 	change_state(State.GAME_WON)
 
 func _on_player_death() -> void:
+	print("Here")
 	currentLives -= 1
 	if currentLives > 0:
-		currentState = State.PAUSE
 		playerrespawn_timer.start()
 	else: 
 		currentState = State.GAME_OVER
@@ -67,7 +67,6 @@ func increase_score(gainedAmount: int) -> void:
 	score_changed.emit(score)
 	
 func _on_respawn_timer_timeout() -> void:
-	currentState = State.PLAYING
 	spawnPlayer()
 
 func spawnPlayer() -> void:

@@ -11,11 +11,13 @@ func _process(delta: float) -> void:
 	pass
 
 func decide_shoot(playerPos: Vector2):
+	if(get_child_count() == 0):
+		queue_free()
 	if(canShoot()):
-		for earthling in get_children():
-			print("Before", rocket)
-			if (!rocket and canShoot() and (abs(playerPos.x - global_position.x) < 200)):
-				rocket = earthling.shoot()
+		var bottom_earthling = get_children()[-1]
+		var speed = 10 - get_child_count()
+		if (!rocket and (abs(playerPos.x - global_position.x) < 200)):
+			rocket = bottom_earthling.shoot(speed)
 
 func canShoot():
-	return (randi() % 10 == 2)
+	return (randi() % 20 == 2)

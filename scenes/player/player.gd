@@ -26,9 +26,8 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	
 func shot():
-	pass
-	#death.emit()
-	#queue_free()
+	death.emit()
+	queue_free()
 
 func shoot():
 	if spawnedRocket: 
