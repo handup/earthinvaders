@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://c6bm88shaywkw" path="res://icon.svg" id="1_u2mrx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4miue"]
+size = Vector2(20, 10)
 
 [sub_resource type="Animation" id="Animation_yqgw1"]
 length = 0.001
@@ -46,12 +47,12 @@ _data = {
 script = ExtResource("1_hq5jk")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1780504415]
-position = Vector2(10, 10)
-scale = Vector2(0.15625, 0.15625)
+position = Vector2(10, 5)
+scale = Vector2(0.15625, 0.078125)
 texture = ExtResource("1_u2mrx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1846906784]
-position = Vector2(10, 10)
+position = Vector2(10, 5)
 shape = SubResource("RectangleShape2D_4miue")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1211069200]

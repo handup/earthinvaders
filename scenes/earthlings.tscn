@@ -18,11 +18,11 @@ script = ExtResource("2_urn64")
 [node name="Brick6" parent="EarthColumn" unique_id=1667136553 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
 
-[node name="Brick7" parent="EarthColumn" unique_id=1082284546 instance=ExtResource("2_01ocv")]
-position = Vector2(50, 200)
-
 [node name="Brick8" parent="EarthColumn" unique_id=1275395542 instance=ExtResource("1_e037t")]
 position = Vector2(50, 110)
+
+[node name="Brick5" parent="EarthColumn" unique_id=1790718887 instance=ExtResource("3_8dgls")]
+position = Vector2(50, 132)
 
 [node name="Brick9" parent="EarthColumn" unique_id=1274962748 instance=ExtResource("3_8dgls")]
 position = Vector2(50, 154)
@@ -30,8 +30,8 @@ position = Vector2(50, 154)
 [node name="Brick10" parent="EarthColumn" unique_id=934882044 instance=ExtResource("2_01ocv")]
 position = Vector2(50, 176)
 
-[node name="Brick5" parent="EarthColumn" unique_id=1790718887 instance=ExtResource("3_8dgls")]
-position = Vector2(50, 132)
+[node name="Brick7" parent="EarthColumn" unique_id=1082284546 instance=ExtResource("2_01ocv")]
+position = Vector2(50, 200)
 
 [node name="EarthColumn2" type="Node2D" parent="." unique_id=253490798]
 position = Vector2(120, 0)
@@ -40,11 +40,11 @@ script = ExtResource("2_urn64")
 [node name="Brick6" parent="EarthColumn2" unique_id=75532010 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
 
-[node name="Brick7" parent="EarthColumn2" unique_id=1542892490 instance=ExtResource("2_01ocv")]
-position = Vector2(50, 200)
-
 [node name="Brick8" parent="EarthColumn2" unique_id=541089734 instance=ExtResource("1_e037t")]
 position = Vector2(50, 110)
+
+[node name="Brick5" parent="EarthColumn2" unique_id=263089986 instance=ExtResource("3_8dgls")]
+position = Vector2(50, 132)
 
 [node name="Brick9" parent="EarthColumn2" unique_id=538438284 instance=ExtResource("3_8dgls")]
 position = Vector2(50, 154)
@@ -52,8 +52,8 @@ position = Vector2(50, 154)
 [node name="Brick10" parent="EarthColumn2" unique_id=1873721539 instance=ExtResource("2_01ocv")]
 position = Vector2(50, 176)
 
-[node name="Brick5" parent="EarthColumn2" unique_id=263089986 instance=ExtResource("3_8dgls")]
-position = Vector2(50, 132)
+[node name="Brick7" parent="EarthColumn2" unique_id=1542892490 instance=ExtResource("2_01ocv")]
+position = Vector2(50, 200)
 
 [node name="EarthColumn3" type="Node2D" parent="." unique_id=1067842380]
 position = Vector2(240, 0)
@@ -62,11 +62,11 @@ script = ExtResource("2_urn64")
 [node name="Brick6" parent="EarthColumn3" unique_id=1569750938 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
 
-[node name="Brick7" parent="EarthColumn3" unique_id=1387344175 instance=ExtResource("2_01ocv")]
-position = Vector2(50, 200)
-
 [node name="Brick8" parent="EarthColumn3" unique_id=183129032 instance=ExtResource("1_e037t")]
 position = Vector2(50, 110)
+
+[node name="Brick5" parent="EarthColumn3" unique_id=86843301 instance=ExtResource("3_8dgls")]
+position = Vector2(50, 132)
 
 [node name="Brick9" parent="EarthColumn3" unique_id=2084056631 instance=ExtResource("3_8dgls")]
 position = Vector2(50, 154)
@@ -74,8 +74,8 @@ position = Vector2(50, 154)
 [node name="Brick10" parent="EarthColumn3" unique_id=1532676039 instance=ExtResource("2_01ocv")]
 position = Vector2(50, 176)
 
-[node name="Brick5" parent="EarthColumn3" unique_id=86843301 instance=ExtResource("3_8dgls")]
-position = Vector2(50, 132)
+[node name="Brick7" parent="EarthColumn3" unique_id=1387344175 instance=ExtResource("2_01ocv")]
+position = Vector2(50, 200)
 
 [node name="EarthColumn4" type="Node2D" parent="." unique_id=80209400]
 position = Vector2(360, 0)
@@ -84,11 +84,11 @@ script = ExtResource("2_urn64")
 [node name="Brick6" parent="EarthColumn4" unique_id=506279158 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
 
-[node name="Brick7" parent="EarthColumn4" unique_id=1783962343 instance=ExtResource("2_01ocv")]
-position = Vector2(50, 200)
-
 [node name="Brick8" parent="EarthColumn4" unique_id=239059704 instance=ExtResource("1_e037t")]
 position = Vector2(50, 110)
+
+[node name="Brick5" parent="EarthColumn4" unique_id=179148060 instance=ExtResource("3_8dgls")]
+position = Vector2(50, 132)
 
 [node name="Brick9" parent="EarthColumn4" unique_id=813318690 instance=ExtResource("3_8dgls")]
 position = Vector2(50, 154)
@@ -96,8 +96,8 @@ position = Vector2(50, 154)
 [node name="Brick10" parent="EarthColumn4" unique_id=59399575 instance=ExtResource("2_01ocv")]
 position = Vector2(50, 176)
 
-[node name="Brick5" parent="EarthColumn4" unique_id=179148060 instance=ExtResource("3_8dgls")]
-position = Vector2(50, 132)
+[node name="Brick7" parent="EarthColumn4" unique_id=1783962343 instance=ExtResource("2_01ocv")]
+position = Vector2(50, 200)
 
 [node name="EarthColumn5" type="Node2D" parent="." unique_id=1465210983]
 position = Vector2(480, 0)
@@ -106,11 +106,11 @@ script = ExtResource("2_urn64")
 [node name="Brick6" parent="EarthColumn5" unique_id=807244192 instance=ExtResource("1_e037t")]
 position = Vector2(50, 88)
 
-[node name="Brick7" parent="EarthColumn5" unique_id=1995335813 instance=ExtResource("2_01ocv")]
-position = Vector2(50, 200)
-
 [node name="Brick8" parent="EarthColumn5" unique_id=963734828 instance=ExtResource("1_e037t")]
 position = Vector2(50, 110)
+
+[node name="Brick5" parent="EarthColumn5" unique_id=1483590420 instance=ExtResource("3_8dgls")]
+position = Vector2(50, 132)
 
 [node name="Brick9" parent="EarthColumn5" unique_id=1073643149 instance=ExtResource("3_8dgls")]
 position = Vector2(50, 154)
@@ -118,8 +118,8 @@ position = Vector2(50, 154)
 [node name="Brick10" parent="EarthColumn5" unique_id=1493131694 instance=ExtResource("2_01ocv")]
 position = Vector2(50, 176)
 
-[node name="Brick5" parent="EarthColumn5" unique_id=1483590420 instance=ExtResource("3_8dgls")]
-position = Vector2(50, 132)
+[node name="Brick7" parent="EarthColumn5" unique_id=1995335813 instance=ExtResource("2_01ocv")]
+position = Vector2(50, 200)
 
 [node name="EarthColumn6" type="Node2D" parent="." unique_id=811762382]
 position = Vector2(600, 0)
