@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cbici8sgdb6i2"]
 
 [ext_resource type="Script" uid="uid://cy2ds6l7f4yu" path="res://scenes/player/player.gd" id="1_8afob"]
+[ext_resource type="AudioStream" uid="uid://cbx0o1oefcwkl" path="res://ASSets/Shoot_01.wav" id="2_dovo2"]
 
 [sub_resource type="Gradient" id="Gradient_sh265"]
 
@@ -27,3 +28,7 @@ offset = Vector2(-1.3280792, 0.14683667)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2139604535]
 position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_vfcb7")
+
+[node name="ShootSound" type="AudioStreamPlayer2D" parent="." unique_id=1866463186]
+stream = ExtResource("2_dovo2")
+volume_db = -15.551

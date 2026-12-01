@@ -5,9 +5,9 @@
 [ext_resource type="Script" uid="uid://dnus5r3jwlmjy" path="res://scenes/area_2d.gd" id="3_sugp2"]
 [ext_resource type="Script" uid="uid://dp2s860osbos3" path="res://scenes/label.gd" id="4_jyhfs"]
 [ext_resource type="Script" uid="uid://u3jnqhp1vk2m" path="res://scenes/game_won_label.gd" id="5_tbgi4"]
-[ext_resource type="Script" uid="uid://cl8ds6mr16lff" path="res://scenes/obstacle.gd" id="6_o6xl0"]
-[ext_resource type="Texture2D" uid="uid://c6bm88shaywkw" path="res://icon.svg" id="7_tipki"]
+[ext_resource type="PackedScene" uid="uid://b5jih02tkgs1w" path="res://scenes/obstacle_group.tscn" id="6_tipki"]
 [ext_resource type="AudioStream" uid="uid://c878xvi73yh7y" path="res://ASSets/earthinvaders.mp3" id="8_tipki"]
+[ext_resource type="Script" uid="uid://c3bb7ia5w8myw" path="res://scenes/life_counter.gd" id="9_85g3d"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_xu7wj"]
 normal = Vector2(1, 0)
@@ -22,9 +22,6 @@ normal = Vector2(0, 1)
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_tbgi4"]
 normal = Vector2(1, 0)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_xu7wj"]
-size = Vector2(126.99999, 127.999985)
 
 [node name="Game" type="Node2D" unique_id=227766720]
 process_mode = 3
@@ -70,19 +67,18 @@ wait_time = 26.700000000000003
 autostart = true
 
 [node name="Label" type="Label" parent="." unique_id=79086232]
+z_index = -1
 offset_left = 5.0
 offset_top = 6.0
 offset_right = 45.0
 offset_bottom = 29.0
 script = ExtResource("4_jyhfs")
 
-[node name="GameWonLabel" type="Label" parent="." unique_id=1498443449]
-visible = false
-offset_left = 331.0
-offset_top = 353.0
-offset_right = 848.0
-offset_bottom = 376.0
-text = "You won. Earthlings annihilated, congratulations on your genocide."
+[node name="GameMessage" type="Label" parent="." unique_id=1498443449]
+offset_left = 346.0
+offset_top = 22.0
+offset_right = 863.0
+offset_bottom = 45.0
 script = ExtResource("5_tbgi4")
 
 [node name="LeftDespawnArea" type="Area2D" parent="." unique_id=1639277196]
@@ -94,56 +90,56 @@ script = ExtResource("3_sugp2")
 position = Vector2(-153, 2)
 shape = SubResource("WorldBoundaryShape2D_tbgi4")
 
-[node name="ObstacleGroup" type="Node2D" parent="." unique_id=294678839]
+[node name="Obstacle" parent="." unique_id=1232198149 instance=ExtResource("6_tipki")]
 position = Vector2(198.00003, 460.09088)
 
-[node name="Obstacle" type="StaticBody2D" parent="ObstacleGroup" unique_id=448411712]
-position = Vector2(45.99997, 3.9091187)
-collision_mask = 3
-script = ExtResource("6_o6xl0")
+[node name="Obstacle2" parent="." unique_id=116502541 instance=ExtResource("6_tipki")]
+position = Vector2(300, 460)
 
-[node name="Sprite2D" type="Sprite2D" parent="ObstacleGroup/Obstacle" unique_id=307986630]
-position = Vector2(-2.0000305, -4.0908813)
-texture = ExtResource("7_tipki")
+[node name="Obstacle3" parent="." unique_id=1067405056 instance=ExtResource("6_tipki")]
+position = Vector2(406, 460.09088)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ObstacleGroup/Obstacle" unique_id=658758185]
-position = Vector2(-2.5000305, -5.0908813)
-shape = SubResource("RectangleShape2D_xu7wj")
+[node name="Obstacle4" parent="." unique_id=886489939 instance=ExtResource("6_tipki")]
+position = Vector2(507.99997, 460)
 
-[node name="Obstacle2" type="StaticBody2D" parent="ObstacleGroup" unique_id=1204144088]
-position = Vector2(305.99997, 1.9091187)
-collision_mask = 3
-script = ExtResource("6_o6xl0")
+[node name="Obstacle5" parent="." unique_id=833427299 instance=ExtResource("6_tipki")]
+position = Vector2(614, 461.09088)
 
-[node name="Sprite2D" type="Sprite2D" parent="ObstacleGroup/Obstacle2" unique_id=874505254]
-position = Vector2(-2.0000305, -4.0908813)
-texture = ExtResource("7_tipki")
+[node name="Obstacle6" parent="." unique_id=903850785 instance=ExtResource("6_tipki")]
+position = Vector2(716, 461)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ObstacleGroup/Obstacle2" unique_id=1806639496]
-position = Vector2(-2.5000305, -5.0908813)
-shape = SubResource("RectangleShape2D_xu7wj")
+[node name="Obstacle7" parent="." unique_id=1615830613 instance=ExtResource("6_tipki")]
+position = Vector2(822, 461.09088)
 
-[node name="Obstacle3" type="StaticBody2D" parent="ObstacleGroup" unique_id=30967243]
-position = Vector2(583, 0.90911865)
-collision_mask = 3
-script = ExtResource("6_o6xl0")
-
-[node name="Sprite2D" type="Sprite2D" parent="ObstacleGroup/Obstacle3" unique_id=1196532599]
-position = Vector2(-2.0000305, -4.0908813)
-texture = ExtResource("7_tipki")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ObstacleGroup/Obstacle3" unique_id=32118241]
-position = Vector2(-2.5000305, -5.0908813)
-shape = SubResource("RectangleShape2D_xu7wj")
+[node name="Obstacle8" parent="." unique_id=1452952374 instance=ExtResource("6_tipki")]
+position = Vector2(923.99994, 461)
 
 [node name="BackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=1382573641]
 stream = ExtResource("8_tipki")
 autoplay = true
 
-[connection signal="game_won" from="." to="GameWonLabel" method="_on_game_game_won"]
+[node name="Background" type="ColorRect" parent="." unique_id=160533543]
+z_index = -1
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.15294118, 0.15294118, 0.26666668, 1)
+
+[node name="LifeCounter" type="HBoxContainer" parent="." unique_id=71335663]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 626.0
+offset_right = 27.0
+offset_bottom = 646.0
+grow_vertical = 0
+script = ExtResource("9_85g3d")
+
+[connection signal="game_won" from="." to="GameMessage" method="_on_game_game_won"]
+[connection signal="player_died" from="." to="LifeCounter" method="_on_game_player_died"]
 [connection signal="score_changed" from="." to="Label" method="_on_game_score_changed"]
 [connection signal="state_changed" from="." to="Earthlings" method="_on_game_state_changed"]
-[connection signal="state_changed" from="." to="GameWonLabel" method="_on_game_state_changed"]
+[connection signal="state_changed" from="." to="GameMessage" method="_on_game_state_changed"]
 [connection signal="body_entered" from="CeilingDespawnArea" to="CeilingDespawnArea" method="_on_body_entered"]
 [connection signal="body_entered" from="FloorDespawnArea" to="FloorDespawnArea" method="_on_body_entered"]
 [connection signal="timeout" from="PlayerRespawnTimer" to="." method="_on_respawn_timer_timeout"]

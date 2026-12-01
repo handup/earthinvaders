@@ -1,48 +1,89 @@
 [gd_scene format=3 uid="uid://cw3ccjna5alap"]
 
-[ext_resource type="Texture2D" uid="uid://c6bm88shaywkw" path="res://icon.svg" id="1_nitsn"]
 [ext_resource type="Script" uid="uid://c0bhxyud44bm2" path="res://scenes/earthling.gd" id="1_owkll"]
+[ext_resource type="Texture2D" uid="uid://b18q2q77kbyec" path="res://ASSets/earthling1.png" id="2_owkll"]
+[ext_resource type="AudioStream" uid="uid://bhhy0nacb52fo" path="res://ASSets/one-shot-pixel-synth_C.wav" id="3_cpajq"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_xu7wj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xu7wj"]
-size = Vector2(29, 22)
+size = Vector2(33, 32)
 
 [sub_resource type="Animation" id="Animation_yqgw1"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:modulate")
+tracks/0/path = NodePath("CollisionShape2D:disabled")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Color(1, 1, 1, 1)]
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("DeathSound:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
 }
 
 [sub_resource type="Animation" id="Animation_30be8"]
 resource_name = "break"
 length = 0.5
+
+[sub_resource type="Animation" id="Animation_cpajq"]
+resource_name = "death"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath(".:modulate")
+tracks/0/path = NodePath("Sprite2D:visible")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.5),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("DeathSound:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_7nhmk"]
 _data = {
 &"RESET": SubResource("Animation_yqgw1"),
-&"break": SubResource("Animation_30be8")
+&"break": SubResource("Animation_30be8"),
+&"death": SubResource("Animation_cpajq")
 }
 
 [node name="Earthling1" type="StaticBody2D" unique_id=1542892490 groups=["Earthling"]]
@@ -51,12 +92,16 @@ script = ExtResource("1_owkll")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1483859268]
 position = Vector2(14.5, 9.999999)
-scale = Vector2(0.22656246, 0.17187499)
-texture = ExtResource("1_nitsn")
+scale = Vector2(2, 2)
+texture = ExtResource("2_owkll")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1835538794]
 position = Vector2(14.5, 10)
 shape = SubResource("RectangleShape2D_xu7wj")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2055638433]
+[node name="DeathPlayer" type="AnimationPlayer" parent="." unique_id=2055638433]
 libraries/ = SubResource("AnimationLibrary_7nhmk")
+
+[node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=883229349]
+stream = ExtResource("3_cpajq")
+volume_db = -20.0

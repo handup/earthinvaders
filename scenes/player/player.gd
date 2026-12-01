@@ -1,6 +1,7 @@
 extends CharacterBody2D
 const rocket = preload("res://scenes/player/rocket.tscn")
 @onready var game: Node2D = $".."
+@onready var shoot_sound: AudioStreamPlayer2D = $ShootSound
 
 
 const SPEED = 500.0
@@ -32,10 +33,11 @@ func shot():
 func shoot():
 	if spawnedRocket: 
 		return
+	shoot_sound.play()
 	var rocketNode: RigidBody2D = rocket.instantiate()
 	spawnedRocket = rocketNode
 	rocketNode.top_level = true
 	rocketNode.position = position
 	rocketNode.position.y -= 20
-	rocketNode.linear_velocity.y = -1500
+	rocketNode.linear_velocity.y = -500
 	add_child(rocketNode)

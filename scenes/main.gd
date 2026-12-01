@@ -5,8 +5,10 @@ const PLAYER = preload("uid://cbici8sgdb6i2")
 @onready var earthlings: Node2D = $Earthlings
 @onready var hellicopter_respawn_timer: Timer = $HELLicopterRespawnTimer
 const HELICOPTER = preload("uid://bmmksnkx8kfhc")
+@onready var life_counter: HBoxContainer = $LifeCounter
 
-const LIVES = 3
+const MAX_LIVES = 3
+const LIVES = MAX_LIVES
 var score = 0
 enum State { PLAYING, PAUSE, GAME_OVER, GAME_WON }
 var currentState = State.PLAYING 
@@ -16,6 +18,7 @@ var remaining_earthlings = 0
 signal state_changed(state: State)
 signal score_changed(score: int)
 signal game_won
+signal player_died
 
 func _ready() -> void:
 	spawnHelicopter()
@@ -55,12 +58,12 @@ func win_game() -> void:
 	change_state(State.GAME_WON)
 
 func _on_player_death() -> void:
-	print("Here")
 	currentLives -= 1
+	life_counter.update_lives(currentLives)
 	if currentLives > 0:
 		playerrespawn_timer.start()
 	else: 
-		currentState = State.GAME_OVER
+		change_state(State.GAME_OVER)
 		
 func increase_score(gainedAmount: int) -> void: 
 	score += gainedAmount

@@ -13,6 +13,10 @@ func _process(delta: float) -> void:
 
 func _on_game_state_changed(state: Main.State) -> void:
 	if state == Main.State.GAME_WON:
+		text = "You won. Earthlings annihilated, congratulations on your genocide."
 		visible = true
-	else:
+	elif state == Main.State.GAME_OVER:
+		text = "You lost. Earthlings prevail, press enter to rewrite history."
+		visible = true
+	else: 
 		visible = false

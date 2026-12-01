@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b5jih02tkgs1w"]
+
+[ext_resource type="PackedScene" uid="uid://de3bjxf3m6y1y" path="res://scenes/obstacle.tscn" id="1_2jwwd"]
+
+[node name="ObstacleGroup" type="Node2D" unique_id=1232198149]
+
+[node name="Obstacle" parent="." unique_id=2087633749 instance=ExtResource("1_2jwwd")]
+
+[node name="Obstacle2" parent="." unique_id=1256853497 instance=ExtResource("1_2jwwd")]
+position = Vector2(32, 0)
+
+[node name="Obstacle3" parent="." unique_id=234312268 instance=ExtResource("1_2jwwd")]
+position = Vector2(32, 32)
+
+[node name="Obstacle4" parent="." unique_id=124907363 instance=ExtResource("1_2jwwd")]
+position = Vector2(0, 32)
