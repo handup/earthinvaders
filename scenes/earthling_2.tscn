@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c0bhxyud44bm2" path="res://scenes/earthling.gd" id="1_510ef"]
 [ext_resource type="Texture2D" uid="uid://b18q2q77kbyec" path="res://ASSets/earthling1.png" id="2_510ef"]
-[ext_resource type="AudioStream" uid="uid://bhhy0nacb52fo" path="res://ASSets/one-shot-pixel-synth_C.wav" id="3_d1uuk"]
+[ext_resource type="AudioStream" uid="uid://s1w5k8kli0l8" path="res://ASSets/144015__satanicupsman__bone_flesh-crush-punch.wav" id="3_d1uuk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4miue"]
 size = Vector2(48, 49)

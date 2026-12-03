@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://cbici8sgdb6i2"]
 
 [ext_resource type="Script" uid="uid://cy2ds6l7f4yu" path="res://scenes/player/player.gd" id="1_8afob"]
-[ext_resource type="AudioStream" uid="uid://cbx0o1oefcwkl" path="res://ASSets/Shoot_01.wav" id="2_dovo2"]
 [ext_resource type="Texture2D" uid="uid://2pvixorlmvhq" path="res://ASSets/player.png" id="2_gmlin"]
+[ext_resource type="AudioStream" uid="uid://bhw3jr25edfyf" path="res://ASSets/421704__bolkmar__sfx-laser-shoot-02.wav" id="3_gmlin"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vfcb7"]
 size = Vector2(16, 64.5)
@@ -24,5 +24,5 @@ offset = Vector2(-1.3280792, 0.14683667)
 shape = SubResource("RectangleShape2D_vfcb7")
 
 [node name="ShootSound" type="AudioStreamPlayer2D" parent="." unique_id=1866463186]
-stream = ExtResource("2_dovo2")
+stream = ExtResource("3_gmlin")
 volume_db = -15.551

@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://c0bhxyud44bm2" path="res://scenes/earthling.gd" id="1_owkll"]
 [ext_resource type="Texture2D" uid="uid://b18q2q77kbyec" path="res://ASSets/earthling1.png" id="2_owkll"]
-[ext_resource type="AudioStream" uid="uid://bhhy0nacb52fo" path="res://ASSets/one-shot-pixel-synth_C.wav" id="3_cpajq"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_xu7wj"]
 
@@ -86,6 +85,8 @@ _data = {
 &"death": SubResource("Animation_cpajq")
 }
 
+[sub_resource type="AudioStreamMicrophone" id="AudioStreamMicrophone_mecms"]
+
 [node name="Earthling1" type="StaticBody2D" unique_id=1542892490 groups=["Earthling"]]
 physics_material_override = SubResource("PhysicsMaterial_xu7wj")
 script = ExtResource("1_owkll")
@@ -103,5 +104,5 @@ shape = SubResource("RectangleShape2D_xu7wj")
 libraries/ = SubResource("AnimationLibrary_7nhmk")
 
 [node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=883229349]
-stream = ExtResource("3_cpajq")
+stream = SubResource("AudioStreamMicrophone_mecms")
 volume_db = -20.0
