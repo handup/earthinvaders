@@ -38,6 +38,6 @@ func shoot():
 	spawnedRocket = rocketNode
 	rocketNode.top_level = true
 	rocketNode.position = position
-	rocketNode.position.y -= 20
+	rocketNode.position.y -= 30
 	rocketNode.linear_velocity.y = -500
 	add_child(rocketNode)

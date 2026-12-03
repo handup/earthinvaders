@@ -2,16 +2,10 @@
 
 [ext_resource type="Script" uid="uid://cy2ds6l7f4yu" path="res://scenes/player/player.gd" id="1_8afob"]
 [ext_resource type="AudioStream" uid="uid://cbx0o1oefcwkl" path="res://ASSets/Shoot_01.wav" id="2_dovo2"]
-
-[sub_resource type="Gradient" id="Gradient_sh265"]
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_c75ft"]
-gradient = SubResource("Gradient_sh265")
-width = 120
-height = 18
+[ext_resource type="Texture2D" uid="uid://2pvixorlmvhq" path="res://ASSets/player.png" id="2_gmlin"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vfcb7"]
-size = Vector2(18, 59)
+size = Vector2(16, 64.5)
 
 [node name="Player" type="CharacterBody2D" unique_id=99828147]
 process_mode = 1
@@ -20,13 +14,13 @@ collision_layer = 2
 script = ExtResource("1_8afob")
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1422871134]
+position = Vector2(8, 3)
 rotation = 1.5707964
-scale = Vector2(0.5004424, 1)
-texture = SubResource("GradientTexture2D_c75ft")
+scale = Vector2(2, 2)
+texture = ExtResource("2_gmlin")
 offset = Vector2(-1.3280792, 0.14683667)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2139604535]
-position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_vfcb7")
 
 [node name="ShootSound" type="AudioStreamPlayer2D" parent="." unique_id=1866463186]

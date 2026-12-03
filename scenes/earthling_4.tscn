@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://by5fuoynjvdyx"]
 
 [ext_resource type="Script" uid="uid://c0bhxyud44bm2" path="res://scenes/earthling.gd" id="1_oux7k"]
-[ext_resource type="Texture2D" uid="uid://b18q2q77kbyec" path="res://ASSets/earthling1.png" id="2_oux7k"]
+[ext_resource type="Texture2D" uid="uid://dfq2rx0rcf3jh" path="res://ASSets/earthling3.png" id="2_jsjcb"]
 [ext_resource type="AudioStream" uid="uid://bhhy0nacb52fo" path="res://ASSets/one-shot-pixel-synth_C.wav" id="3_jsjcb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4miue"]
@@ -90,7 +90,7 @@ script = ExtResource("1_oux7k")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1834894635]
 position = Vector2(6.999999, 10)
 scale = Vector2(2, 2)
-texture = ExtResource("2_oux7k")
+texture = ExtResource("2_jsjcb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1846906784]
 position = Vector2(7, 10)
