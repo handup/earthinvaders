@@ -10,6 +10,7 @@
 script = ExtResource("1_g8pf7")
 
 [node name="Movement" type="Timer" parent="." unique_id=628573124]
+wait_time = 0.25
 autostart = true
 
 [node name="EarthColumn" type="Node2D" parent="." unique_id=1857602965]

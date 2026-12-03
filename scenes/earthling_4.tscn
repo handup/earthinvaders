@@ -2,7 +2,8 @@
 
 [ext_resource type="Script" uid="uid://c0bhxyud44bm2" path="res://scenes/earthling.gd" id="1_oux7k"]
 [ext_resource type="Texture2D" uid="uid://dfq2rx0rcf3jh" path="res://ASSets/earthling3.png" id="2_jsjcb"]
-[ext_resource type="AudioStream" uid="uid://s1w5k8kli0l8" path="res://ASSets/144015__satanicupsman__bone_flesh-crush-punch.wav" id="3_jsjcb"]
+[ext_resource type="PackedScene" uid="uid://jgmg4mpf5yjr" path="res://scenes/death_sound.tscn" id="3_jsjcb"]
+[ext_resource type="PackedScene" uid="uid://w8gat3jqi3ke" path="res://scenes/earthling_shoot_sound.tscn" id="4_ayfse"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4miue"]
 size = Vector2(32, 32)
@@ -96,9 +97,12 @@ texture = ExtResource("2_jsjcb")
 position = Vector2(7, 10)
 shape = SubResource("RectangleShape2D_4miue")
 
-[node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=1522392349]
-stream = ExtResource("3_jsjcb")
-volume_db = -20.0
-
 [node name="DeathPlayer" type="AnimationPlayer" parent="." unique_id=343347770]
 libraries/ = SubResource("AnimationLibrary_jsjcb")
+
+[node name="DeathSound" parent="." unique_id=160781694 instance=ExtResource("3_jsjcb")]
+position = Vector2(-52, -24)
+
+[node name="EarthlingShootSound" parent="." unique_id=1668337849 instance=ExtResource("4_ayfse")]
+position = Vector2(-21, 27)
+volume_db = -28.37

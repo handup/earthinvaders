@@ -3,6 +3,7 @@ const rocket = preload("uid://co27dlwb005te")
 @onready var game: Main = $"../../.."
 @onready var death_sound: AudioStreamPlayer2D = $DeathSound
 @onready var death_player: AnimationPlayer = $DeathPlayer
+@onready var earthling_shoot_sound: AudioStreamPlayer2D = $EarthlingShootSound
 
 
 var spawnedRocket = null
@@ -27,6 +28,8 @@ func shot():
 func shoot(speed: float):
 	if spawnedRocket: 
 		return
+	print("shooting")
+	earthling_shoot_sound.play()
 	var rocketNode: RigidBody2D = rocket.instantiate()
 	spawnedRocket = rocketNode
 	rocketNode.top_level = true

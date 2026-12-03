@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://jgmg4mpf5yjr"]
+
+[ext_resource type="AudioStream" uid="uid://cb1m4mjgxe2ac" path="res://ASSets/mouthsoundsA.wav" id="1_uxlke"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_ygdbc"]
+random_pitch = 1.1816751
+streams_count = 1
+stream_0/stream = ExtResource("1_uxlke")
+
+[node name="DeathSound" type="AudioStreamPlayer2D" unique_id=160781694]
+stream = SubResource("AudioStreamRandomizer_ygdbc")
+volume_db = -20.0
+pitch_scale = 4.0

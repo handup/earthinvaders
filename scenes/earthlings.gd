@@ -12,7 +12,6 @@ func _physics_process(delta: float) -> void:
 	match game.currentState:
 		Main.State.PLAYING:
 			movement.paused = false
-			print(delta)
 			shootIfPlayerClose()
 		Main.State.PAUSE, Main.State.GAME_OVER:
 			movement.paused = true
@@ -27,7 +26,7 @@ func shootIfPlayerClose():
 func _on_movement_timeout():
 	if movementCounter % 20 == 0:
 		for earthling in get_tree().get_nodes_in_group("E_Row" + str(currentRow + 1)):
-			earthling.position.y += MOVEMENT_DISTANCE
+			earthling.position.y += direction
 	else:
 		for earthling in get_tree().get_nodes_in_group("E_Row" + str(currentRow + 1)):
 			earthling.position.x += direction

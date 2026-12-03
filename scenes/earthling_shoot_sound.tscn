@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://w8gat3jqi3ke"]
+
+[ext_resource type="AudioStream" uid="uid://cv5jq3luq0ukw" path="res://ASSets/mouthsoundsC.wav" id="1_57217"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_57217"]
+random_pitch = 1.1632544
+streams_count = 1
+stream_0/stream = ExtResource("1_57217")
+
+[node name="EarthlingShootSound" type="AudioStreamPlayer2D" unique_id=1668337849]
+stream = SubResource("AudioStreamRandomizer_57217")
+volume_db = -25.453
+pitch_scale = 2.75

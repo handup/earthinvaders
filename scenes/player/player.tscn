@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cy2ds6l7f4yu" path="res://scenes/player/player.gd" id="1_8afob"]
 [ext_resource type="Texture2D" uid="uid://2pvixorlmvhq" path="res://ASSets/player.png" id="2_gmlin"]
-[ext_resource type="AudioStream" uid="uid://bhw3jr25edfyf" path="res://ASSets/421704__bolkmar__sfx-laser-shoot-02.wav" id="3_gmlin"]
+[ext_resource type="AudioStream" uid="uid://cbgohbnuhon87" path="res://ASSets/421704__bolkmar__sfx-laser-shoot-02.wav" id="3_gmlin"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vfcb7"]
 size = Vector2(16, 64.5)

@@ -48,7 +48,6 @@ func _input(event: InputEvent) -> void:
 		
 func _on_enemy_death(score_gained: int) -> void:
 	increase_score(score_gained)
-	print("Earthlings: ", remaining_earthlings)
 	remaining_earthlings -= 1
 	if remaining_earthlings == 0:
 		win_game()
