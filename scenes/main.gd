@@ -6,6 +6,8 @@ const PLAYER = preload("uid://cbici8sgdb6i2")
 @onready var hellicopter_respawn_timer: Timer = $HELLicopterRespawnTimer
 const HELICOPTER = preload("uid://bmmksnkx8kfhc")
 @onready var life_counter: HBoxContainer = $LifeCounter
+@onready var background_music: AudioStreamPlayer2D = $BackgroundMusic
+
 
 const MAX_LIVES = 3
 const LIVES = MAX_LIVES
@@ -64,6 +66,8 @@ func _on_player_death() -> void:
 		playerrespawn_timer.start()
 	else: 
 		change_state(State.GAME_OVER)
+		background_music.stream = load("res://ASSets/earthinvadersWin.mp3")
+		background_music.play()
 		
 func increase_score(gainedAmount: int) -> void: 
 	score += gainedAmount

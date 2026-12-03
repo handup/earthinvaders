@@ -20,5 +20,5 @@ func decide_shoot(playerPos: Vector2):
 			rocket = bottom_earthling.shoot(speed)
 
 func canShoot():
-	var randomNumber = randi() % 10000
+	var randomNumber = randi() % 200
 	return randomNumber == 1

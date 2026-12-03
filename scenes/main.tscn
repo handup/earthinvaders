@@ -135,6 +135,9 @@ offset_bottom = 646.0
 grow_vertical = 0
 script = ExtResource("9_85g3d")
 
+[node name="Camera2D" type="Camera2D" parent="." unique_id=986904637]
+position = Vector2(580, 323)
+
 [connection signal="game_won" from="." to="GameMessage" method="_on_game_game_won"]
 [connection signal="player_died" from="." to="LifeCounter" method="_on_game_player_died"]
 [connection signal="score_changed" from="." to="Label" method="_on_game_score_changed"]
