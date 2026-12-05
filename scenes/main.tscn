@@ -91,19 +91,19 @@ position = Vector2(-153, 2)
 shape = SubResource("WorldBoundaryShape2D_tbgi4")
 
 [node name="Obstacle" parent="." unique_id=1232198149 instance=ExtResource("6_tipki")]
-position = Vector2(171, 460)
+position = Vector2(134, 459)
 
 [node name="Obstacle3" parent="." unique_id=1067405056 instance=ExtResource("6_tipki")]
-position = Vector2(378.99997, 460)
+position = Vector2(343, 459)
 
 [node name="Obstacle5" parent="." unique_id=833427299 instance=ExtResource("6_tipki")]
-position = Vector2(587, 461)
+position = Vector2(549.5, 459)
 
 [node name="Obstacle7" parent="." unique_id=1615830613 instance=ExtResource("6_tipki")]
-position = Vector2(795, 461)
+position = Vector2(759, 459)
 
 [node name="Obstacle8" parent="." unique_id=1452952374 instance=ExtResource("6_tipki")]
-position = Vector2(987, 460.90912)
+position = Vector2(967, 459)
 
 [node name="BackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=1382573641]
 stream = ExtResource("8_tipki")
