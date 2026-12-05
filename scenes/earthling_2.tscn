@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://c0bhxyud44bm2" path="res://scenes/earthling.gd" id="1_510ef"]
 [ext_resource type="Texture2D" uid="uid://b18q2q77kbyec" path="res://ASSets/earthling1.png" id="2_510ef"]
-[ext_resource type="AudioStream" uid="uid://s1w5k8kli0l8" path="res://ASSets/144015__satanicupsman__bone_flesh-crush-punch.wav" id="3_d1uuk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4miue"]
 size = Vector2(48, 49)
@@ -97,7 +96,6 @@ position = Vector2(9, 2.5)
 shape = SubResource("RectangleShape2D_4miue")
 
 [node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=1469361554]
-stream = ExtResource("3_d1uuk")
 volume_db = -20.0
 
 [node name="DeathPlayer" type="AnimationPlayer" parent="." unique_id=438910517]

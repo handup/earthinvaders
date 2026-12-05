@@ -26,7 +26,7 @@ func shootIfPlayerClose():
 func _on_movement_timeout():
 	if movementCounter % 20 == 0:
 		for earthling in get_tree().get_nodes_in_group("E_Row" + str(currentRow + 1)):
-			earthling.position.y += direction
+			earthling.position.y += MOVEMENT_DISTANCE
 	else:
 		for earthling in get_tree().get_nodes_in_group("E_Row" + str(currentRow + 1)):
 			earthling.position.x += direction
