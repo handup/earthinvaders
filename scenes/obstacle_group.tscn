@@ -1,16 +1,99 @@
 [gd_scene format=3 uid="uid://b5jih02tkgs1w"]
 
 [ext_resource type="PackedScene" uid="uid://de3bjxf3m6y1y" path="res://scenes/obstacle.tscn" id="1_2jwwd"]
+[ext_resource type="PackedScene" uid="uid://bwsh58cwks3j5" path="res://scenes/obstacle_corner_left.tscn" id="2_t67sk"]
+[ext_resource type="PackedScene" uid="uid://b7hmy5vte7vqu" path="res://scenes/obstacle_corner_right.tscn" id="3_epks5"]
+[ext_resource type="PackedScene" uid="uid://dn55oxk6i0s2f" path="res://scenes/obstacle_bottom_corner_right.tscn" id="4_vb54j"]
+[ext_resource type="PackedScene" uid="uid://bafk0crdx210f" path="res://scenes/obstacle_bottom_corner_left.tscn" id="5_4kysr"]
 
 [node name="ObstacleGroup" type="Node2D" unique_id=1232198149]
+scale = Vector2(0.5, 0.5)
 
-[node name="Obstacle" parent="." unique_id=2087633749 instance=ExtResource("1_2jwwd")]
+[node name="Obstacle" parent="." unique_id=1993583248 instance=ExtResource("1_2jwwd")]
+position = Vector2(-32, -16)
 
 [node name="Obstacle2" parent="." unique_id=1256853497 instance=ExtResource("1_2jwwd")]
+position = Vector2(0, -16)
+
+[node name="Obstacle5" parent="." unique_id=2009041969 instance=ExtResource("1_2jwwd")]
+position = Vector2(32, -16)
+
+[node name="Obstacle13" parent="." unique_id=91480506 instance=ExtResource("1_2jwwd")]
+position = Vector2(64, -16)
+
+[node name="Obstacle14" parent="." unique_id=1037524600 instance=ExtResource("1_2jwwd")]
+position = Vector2(-32, 0)
+
+[node name="Obstacle17" parent="." unique_id=1767978548 instance=ExtResource("1_2jwwd")]
+position = Vector2(-32, 48)
+
+[node name="Obstacle19" parent="." unique_id=140951542 instance=ExtResource("1_2jwwd")]
 position = Vector2(32, 0)
 
-[node name="Obstacle3" parent="." unique_id=234312268 instance=ExtResource("1_2jwwd")]
-position = Vector2(32, 32)
+[node name="Obstacle6" parent="." unique_id=1938256498 instance=ExtResource("1_2jwwd")]
 
-[node name="Obstacle4" parent="." unique_id=124907363 instance=ExtResource("1_2jwwd")]
+[node name="Obstacle24" parent="." unique_id=1013055051 instance=ExtResource("1_2jwwd")]
+position = Vector2(96, -16)
+
+[node name="Obstacle25" parent="." unique_id=2126986014 instance=ExtResource("1_2jwwd")]
+position = Vector2(128, -16)
+
+[node name="Obstacle7" parent="." unique_id=2087633749 instance=ExtResource("1_2jwwd")]
+position = Vector2(0, -32)
+
+[node name="Obstacle8" parent="." unique_id=557395036 instance=ExtResource("1_2jwwd")]
+position = Vector2(32, -32)
+
+[node name="Obstacle27" parent="." unique_id=1186486758 instance=ExtResource("1_2jwwd")]
+position = Vector2(64, -32)
+
+[node name="Obstacle29" parent="." unique_id=1878995867 instance=ExtResource("1_2jwwd")]
+position = Vector2(96, -32)
+
+[node name="Obstacle32" parent="." unique_id=555825107 instance=ExtResource("1_2jwwd")]
+position = Vector2(64, 0)
+
+[node name="Obstacle15" parent="." unique_id=969606666 instance=ExtResource("1_2jwwd")]
+position = Vector2(128, 0)
+
+[node name="Obstacle34" parent="." unique_id=2114320382 instance=ExtResource("1_2jwwd")]
+position = Vector2(96, 0)
+
+[node name="ObstacleCornerLeft" parent="." unique_id=1277566727 instance=ExtResource("2_t67sk")]
+position = Vector2(-32, -32)
+
+[node name="Obstacle3" parent="." unique_id=1580519638 instance=ExtResource("1_2jwwd")]
+position = Vector2(-32, 16)
+
+[node name="Obstacle4" parent="." unique_id=9271180 instance=ExtResource("1_2jwwd")]
+position = Vector2(0, 16)
+
+[node name="Obstacle9" parent="." unique_id=1618074045 instance=ExtResource("1_2jwwd")]
+position = Vector2(32, 16)
+
+[node name="Obstacle16" parent="." unique_id=1082879954 instance=ExtResource("1_2jwwd")]
+position = Vector2(64, 16)
+
+[node name="Obstacle26" parent="." unique_id=841058007 instance=ExtResource("1_2jwwd")]
+position = Vector2(96, 16)
+
+[node name="Obstacle28" parent="." unique_id=396560862 instance=ExtResource("1_2jwwd")]
+position = Vector2(128, 16)
+
+[node name="Obstacle10" parent="." unique_id=2035361700 instance=ExtResource("1_2jwwd")]
+position = Vector2(-32, 32)
+
+[node name="Obstacle33" parent="." unique_id=404222958 instance=ExtResource("1_2jwwd")]
+position = Vector2(128, 32)
+
+[node name="Obstacle20" parent="." unique_id=1546639434 instance=ExtResource("1_2jwwd")]
+position = Vector2(128, 48)
+
+[node name="ObstacleCornerRight" parent="." unique_id=1315236461 instance=ExtResource("3_epks5")]
+position = Vector2(128, -32)
+
+[node name="ObstacleBottomCornerRight" parent="." unique_id=704775371 instance=ExtResource("4_vb54j")]
+position = Vector2(96, 32)
+
+[node name="ObstacleBottomCornerLeft" parent="." unique_id=725575099 instance=ExtResource("5_4kysr")]
 position = Vector2(0, 32)

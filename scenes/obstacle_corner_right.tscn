@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b7hmy5vte7vqu"]
+
+[ext_resource type="Script" uid="uid://3p8mslon8iek" path="res://scenes/obstacle_corner_left.gd" id="1_ymmmr"]
+[ext_resource type="Texture2D" uid="uid://d1git7xuswgj2" path="res://ASSets/obstacle_corner_left.png" id="2_470nx"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ya4ey"]
+points = PackedVector2Array(3, -14, 3, 2, -29, 2, -13, -14)
+
+[node name="ObstacleCornerRight" type="StaticBody2D" unique_id=2087633749]
+collision_mask = 3
+script = ExtResource("1_ymmmr")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1457589177]
+position = Vector2(0, 8)
+texture = ExtResource("2_470nx")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2085290772]
+position = Vector2(-13, 14)
+scale = Vector2(-1, 1)
+shape = SubResource("ConvexPolygonShape2D_ya4ey")

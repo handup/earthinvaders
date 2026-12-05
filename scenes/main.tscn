@@ -67,7 +67,6 @@ wait_time = 26.700000000000003
 autostart = true
 
 [node name="Label" type="Label" parent="." unique_id=79086232]
-z_index = -1
 offset_left = 5.0
 offset_top = 6.0
 offset_right = 45.0
@@ -91,28 +90,19 @@ position = Vector2(-153, 2)
 shape = SubResource("WorldBoundaryShape2D_tbgi4")
 
 [node name="Obstacle" parent="." unique_id=1232198149 instance=ExtResource("6_tipki")]
-position = Vector2(198.00003, 460.09088)
-
-[node name="Obstacle2" parent="." unique_id=116502541 instance=ExtResource("6_tipki")]
-position = Vector2(300, 460)
+position = Vector2(171, 460)
 
 [node name="Obstacle3" parent="." unique_id=1067405056 instance=ExtResource("6_tipki")]
-position = Vector2(406, 460.09088)
-
-[node name="Obstacle4" parent="." unique_id=886489939 instance=ExtResource("6_tipki")]
-position = Vector2(507.99997, 460)
+position = Vector2(378.99997, 460)
 
 [node name="Obstacle5" parent="." unique_id=833427299 instance=ExtResource("6_tipki")]
-position = Vector2(614, 461.09088)
-
-[node name="Obstacle6" parent="." unique_id=903850785 instance=ExtResource("6_tipki")]
-position = Vector2(716, 461)
+position = Vector2(587, 461)
 
 [node name="Obstacle7" parent="." unique_id=1615830613 instance=ExtResource("6_tipki")]
-position = Vector2(822, 461.09088)
+position = Vector2(795, 461)
 
 [node name="Obstacle8" parent="." unique_id=1452952374 instance=ExtResource("6_tipki")]
-position = Vector2(923.99994, 461)
+position = Vector2(987, 460.90912)
 
 [node name="BackgroundMusic" type="AudioStreamPlayer2D" parent="." unique_id=1382573641]
 stream = ExtResource("8_tipki")
