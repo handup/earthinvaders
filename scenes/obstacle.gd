@@ -3,6 +3,9 @@ const OBSTACLE_DAMAGED_1 = preload("uid://byj2ykxc6skxj")
 const OBSTACLE_DAMAGE_2 = preload("uid://brofa5clocail")
 const OBSTACLE_DAMAGE_3 = preload("uid://p4sk80bip2gx")
 @onready var sprite_2d: Sprite2D = $Sprite2D
+@onready var chip_effect_right: CPUParticles2D = $ChipEffectRight
+@onready var chip_effect_left: CPUParticles2D = $ChipEffectLeft
+@onready var destroy_animation: AnimationPlayer = $DestroyAnimation
 
 const MAX_HP = 4
 var hp = MAX_HP
@@ -18,6 +21,8 @@ func shot():
 	hp -= 1
 	hits_taken += 1
 	if (hp == 0):
+		destroy_animation.play("destroy")
+		await destroy_animation.animation_finished
 		queue_free()
 	else:
 		sprite_2d.texture = spriteArray[hits_taken - 1]

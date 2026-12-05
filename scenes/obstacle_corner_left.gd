@@ -3,6 +3,7 @@ extends StaticBody2D
 const OBSTACLE_CORNER_LEFT_DAMAGE_1 = preload("uid://cqpub6nad7w26")
 const OBSTACLE_CORNER_LEFT_DAMAGE_2 = preload("uid://fsu3ywxmucki")
 const OBSTACLE_CORNER_LEFT_DAMAGE_3 = preload("uid://b86it2dy31up6")
+@onready var destroy_animation: AnimationPlayer = $DestroyAnimation
 
 const MAX_HP = 4
 var hp = MAX_HP
@@ -18,6 +19,8 @@ func shot():
 	hp -= 1
 	hits_taken += 1
 	if (hp == 0):
+		destroy_animation.play("destroy")
+		await destroy_animation.animation_finished
 		queue_free()
 	else:
 		sprite_2d.texture = spriteArray[hits_taken - 1]

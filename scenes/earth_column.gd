@@ -16,9 +16,9 @@ func decide_shoot(playerPos: Vector2):
 	if(canShoot() == true):
 		var bottom_earthling = get_children()[-1]
 		var speed = 10 - get_child_count()
-		if (!rocket and (abs(playerPos.x - bottom_earthling.global_position.x) < 200)):
+		if (!rocket and (abs(playerPos.x - bottom_earthling.global_position.x) < 300)):
 			rocket = bottom_earthling.shoot(speed)
 
 func canShoot():
-	var randomNumber = randi() % 200
+	var randomNumber = randi() % 75
 	return randomNumber == 1

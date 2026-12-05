@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://cwut7bxrtrpwa"]
 
-[ext_resource type="Texture2D" uid="uid://c6bm88shaywkw" path="res://icon.svg" id="1_tf86k"]
+[ext_resource type="Texture2D" uid="uid://bq85657xu66rq" path="res://ASSets/heart.png" id="1_tf86k"]
 
 [node name="Life" type="TextureRect" unique_id=733366010]
 custom_minimum_size = Vector2(35, 35)
 custom_maximum_size = Vector2(35, 35)
-scale = Vector2(0.1, 0.1)
+scale = Vector2(2, 2)
 texture = ExtResource("1_tf86k")
