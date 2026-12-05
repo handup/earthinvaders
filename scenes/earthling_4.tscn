@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dfq2rx0rcf3jh" path="res://ASSets/earthling3.png" id="2_jsjcb"]
 [ext_resource type="PackedScene" uid="uid://jgmg4mpf5yjr" path="res://scenes/death_sound.tscn" id="3_jsjcb"]
 [ext_resource type="PackedScene" uid="uid://w8gat3jqi3ke" path="res://scenes/earthling_shoot_sound.tscn" id="4_ayfse"]
+[ext_resource type="PackedScene" uid="uid://b85fyei3gvu08" path="res://scenes/explosion.tscn" id="5_ls0s2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4miue"]
 size = Vector2(32, 32)
@@ -29,6 +30,18 @@ tracks/1/path = NodePath("DeathSound:playing")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Explosion:emitting")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
@@ -77,6 +90,18 @@ tracks/2/keys = {
 "update": 1,
 "values": [true]
 }
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Explosion:emitting")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_jsjcb"]
 _data = {
@@ -106,3 +131,6 @@ position = Vector2(-52, -24)
 [node name="EarthlingShootSound" parent="." unique_id=1668337849 instance=ExtResource("4_ayfse")]
 position = Vector2(-21, 27)
 volume_db = -28.37
+
+[node name="Explosion" parent="." unique_id=93527110 instance=ExtResource("5_ls0s2")]
+position = Vector2(7, 10)

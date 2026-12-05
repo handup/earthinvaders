@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://b5jih02tkgs1w" path="res://scenes/obstacle_group.tscn" id="6_tipki"]
 [ext_resource type="AudioStream" uid="uid://c878xvi73yh7y" path="res://ASSets/earthinvaders.mp3" id="8_tipki"]
 [ext_resource type="Script" uid="uid://c3bb7ia5w8myw" path="res://scenes/life_counter.gd" id="9_85g3d"]
+[ext_resource type="Texture2D" uid="uid://d4fugvhunx0br" path="res://ASSets/background.png" id="9_choun"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_xu7wj"]
 normal = Vector2(1, 0)
@@ -109,7 +110,8 @@ position = Vector2(967, 459)
 stream = ExtResource("8_tipki")
 autoplay = true
 
-[node name="Background" type="ColorRect" parent="." unique_id=160533543]
+[node name="Background2" type="ColorRect" parent="." unique_id=160533543]
+visible = false
 z_index = -1
 offset_right = 1152.0
 offset_bottom = 648.0
@@ -128,6 +130,12 @@ script = ExtResource("9_85g3d")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=986904637]
 position = Vector2(576, 323)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1274749077]
+z_index = -1
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("9_choun")
 
 [connection signal="game_won" from="." to="GameMessage" method="_on_game_game_won"]
 [connection signal="player_died" from="." to="LifeCounter" method="_on_game_player_died"]

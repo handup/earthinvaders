@@ -46,6 +46,9 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_cancel"):
 		change_state(State.PAUSE if currentState == State.PLAYING else State.PLAYING)
 		
+	if currentState == State.GAME_OVER and event.is_action_pressed("reset"):
+		get_tree().reload_current_scene()
+		
 func _on_enemy_death(score_gained: int) -> void:
 	increase_score(score_gained)
 	remaining_earthlings -= 1
@@ -53,7 +56,8 @@ func _on_enemy_death(score_gained: int) -> void:
 		win_game()
 		
 func _on_helicopter_death() -> void:
-	increase_score(300)
+	if currentState != State.GAME_WON:
+		increase_score(300)
 		
 func win_game() -> void:
 	change_state(State.GAME_WON)
