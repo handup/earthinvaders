@@ -25,6 +25,7 @@ normal = Vector2(1, 0)
 
 [node name="Game" type="Node2D" unique_id=227766720]
 process_mode = 3
+position = Vector2(1, 0)
 script = ExtResource("1_jyhfs")
 
 [node name="LeftWall" type="StaticBody2D" parent="." unique_id=821171872]
@@ -126,7 +127,7 @@ grow_vertical = 0
 script = ExtResource("9_85g3d")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=986904637]
-position = Vector2(580, 323)
+position = Vector2(576, 323)
 
 [connection signal="game_won" from="." to="GameMessage" method="_on_game_game_won"]
 [connection signal="player_died" from="." to="LifeCounter" method="_on_game_player_died"]
