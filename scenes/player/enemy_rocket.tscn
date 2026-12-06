@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://co27dlwb005te"]
 
-[ext_resource type="Script" uid="uid://de4q0btsbsea4" path="res://scenes/player/rocket.gd" id="1_qss0b"]
+[ext_resource type="Script" uid="uid://blpbn75tytdhs" path="res://scenes/player/enemy_rocket.gd" id="1_lq13f"]
 [ext_resource type="Texture2D" uid="uid://by25q3jt5xogy" path="res://ASSets/enemyRocket.png" id="2_lq13f"]
+[ext_resource type="AudioStream" uid="uid://cbx0o1oefcwkl" path="res://ASSets/Shoot_01.wav" id="3_dcqfa"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1lldk"]
 friction = 0.0
@@ -9,6 +10,90 @@ bounce = 1.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0wfyh"]
 size = Vector2(4, 32)
+
+[sub_resource type="Animation" id="Animation_dcqfa"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HitSound:playing")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_vf3cf"]
+resource_name = "destroy"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HitSound:playing")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_73m5t"]
+_data = {
+&"RESET": SubResource("Animation_dcqfa"),
+&"destroy": SubResource("Animation_vf3cf")
+}
 
 [node name="Enemy_Rocket" type="RigidBody2D" unique_id=1555654723 groups=["enemy_rocket"]]
 z_index = 999
@@ -18,7 +103,7 @@ physics_material_override = SubResource("PhysicsMaterial_1lldk")
 gravity_scale = 0.0
 contact_monitor = true
 max_contacts_reported = 1
-script = ExtResource("1_qss0b")
+script = ExtResource("1_lq13f")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1915268044]
 position = Vector2(-1, -3)
@@ -31,4 +116,9 @@ scale = Vector2(0.5, 0.5)
 shape = SubResource("RectangleShape2D_0wfyh")
 
 [node name="HitSound" type="AudioStreamPlayer2D" parent="." unique_id=469417145]
+stream = ExtResource("3_dcqfa")
+volume_db = -5.193
 pitch_scale = 2.01
+
+[node name="DestroyAnimation" type="AnimationPlayer" parent="." unique_id=1521977537]
+libraries/ = SubResource("AnimationLibrary_73m5t")

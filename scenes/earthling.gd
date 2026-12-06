@@ -26,7 +26,7 @@ func shot():
 	queue_free()
 
 func shoot(speed: float):
-	if spawnedRocket: 
+	if spawnedRocket || death_player.is_playing(): 
 		return
 	print("shooting")
 	earthling_shoot_sound.play()
