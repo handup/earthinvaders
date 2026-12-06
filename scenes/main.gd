@@ -57,6 +57,8 @@ func _on_helicopter_death() -> void:
 		
 func win_game() -> void:
 	change_state(State.GAME_WON)
+	background_music.stream = load("res://ASSets/EarthIndaversLose.wav")
+	background_music.play()
 
 func _on_player_death() -> void:
 	currentLives -= 1
