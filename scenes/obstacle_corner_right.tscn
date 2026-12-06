@@ -6,6 +6,114 @@
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ya4ey"]
 points = PackedVector2Array(3, -14, 3, 2, -29, 2, -13, -14)
 
+[sub_resource type="Animation" id="Animation_drdry"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ChipEffectRight:emitting")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ChipEffectLeft:emitting")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CollisionShape2D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_cjuko"]
+resource_name = "destroy"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ChipEffectRight:emitting")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ChipEffectLeft:emitting")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CollisionShape2D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ymmmr"]
+_data = {
+&"RESET": SubResource("Animation_drdry"),
+&"destroy": SubResource("Animation_cjuko")
+}
+
 [node name="ObstacleCornerRight" type="StaticBody2D" unique_id=2087633749]
 collision_mask = 3
 script = ExtResource("1_ymmmr")
@@ -19,3 +127,27 @@ flip_h = true
 position = Vector2(-13, 14)
 scale = Vector2(-1, 1)
 shape = SubResource("ConvexPolygonShape2D_ya4ey")
+
+[node name="DestroyAnimation" type="AnimationPlayer" parent="." unique_id=255251056]
+libraries/ = SubResource("AnimationLibrary_ymmmr")
+
+[node name="ChipEffectRight" type="CPUParticles2D" parent="." unique_id=1887624267]
+emitting = false
+amount = 4
+one_shot = true
+explosiveness = 0.47
+fixed_fps = 60
+initial_velocity_min = 200.0
+initial_velocity_max = 200.0
+color = Color(0.7764706, 0.62352943, 0.64705884, 1)
+
+[node name="ChipEffectLeft" type="CPUParticles2D" parent="." unique_id=1816487142]
+rotation = 3.1415927
+emitting = false
+amount = 4
+one_shot = true
+explosiveness = 0.47
+fixed_fps = 60
+initial_velocity_min = 200.0
+initial_velocity_max = 200.0
+color = Color(0.7764706, 0.62352943, 0.64705884, 1)

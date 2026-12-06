@@ -40,4 +40,4 @@ func shoot():
 	rocketNode.position = position
 	rocketNode.position.y -= 30
 	rocketNode.linear_velocity.y = -500
-	add_child(rocketNode)
+	game.add_child(rocketNode)
