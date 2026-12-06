@@ -1,6 +1,7 @@
 extends CharacterBody2D
+@onready var death_animation: AnimationPlayer = $DeathAnimation
 
-const SPEED = 150
+const SPEED = 100
 
 signal death
 
@@ -13,4 +14,6 @@ func _process(delta: float) -> void:
 	
 func shot() -> void:
 	death.emit()
+	death_animation.play("break")
+	await death_animation.animation_finished
 	queue_free()

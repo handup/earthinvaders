@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c5lxep6gaxhuu"]
+
+[sub_resource type="Curve" id="Curve_4miue"]
+_data = [Vector2(0.0053191558, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="BigExplosion" type="CPUParticles2D" unique_id=93527110]
+emitting = false
+amount = 70
+one_shot = true
+explosiveness = 1.0
+fixed_fps = 60
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 50.0
+initial_velocity_max = 100.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+scale_amount_curve = SubResource("Curve_4miue")
+color = Color(0.9490196, 0.827451, 0.67058825, 1)
